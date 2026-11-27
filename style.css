@@ -210,6 +210,35 @@
     gap: 32px;
   }
   
+  /* Hero zweispaltig (wie Jury-Sektion) */
+  .hero--split {
+    gap: 4rem;
+    padding: 4rem var(--section-pad-x);
+    flex-wrap: wrap;
+  }
+  
+  .hero__visual {
+    flex: 0 1 604px;
+    max-width: 500px;
+  }
+  
+  .hero__img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  .hero--split .hero__content {
+    flex: 0 1 485px;
+    max-width: none;
+    align-items: flex-start;
+    gap: 33px;
+  }
+  
+  .hero__title {
+    text-align: left;
+  }
+  
   /* —— Sektion: Jury (grün) —— */
   .section-jury {
     background: var(--forest);
