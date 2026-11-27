@@ -881,6 +881,83 @@
   .section-impressum__title-wrap {
     margin-bottom: 4rem;
   }
+
+  /* —— Pressetext / News (abwechselnd hell und dunkel) —— */
+  .section-news {
+    display: flex;
+    justify-content: center;
+    padding: 4rem var(--section-pad-x);
+    background: var(--cream);
+    color: var(--forest);
+  }
+
+  .section-news--dark {
+    background: var(--forest);
+    color: var(--lime);
+  }
+
+  .news__content {
+    max-width: 760px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .news__lead {
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+
+  .news__subheading {
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+    font-weight: 600;
+    margin-top: 1rem;
+  }
+
+  .news__facts {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .news__content a:not(.btn) {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    word-break: break-word;
+  }
+
+  .news__content a:not(.btn):hover {
+    color: var(--sage);
+  }
+
+  .news__quote {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding-left: 1.25rem;
+    border-left: 3px solid var(--sage);
+  }
+
+  .news__quote-name {
+    font-weight: 700;
+  }
+
+  .news__quote-role {
+    font-style: italic;
+    margin-bottom: 0.5rem;
+  }
+
+  .section-news .btn--center {
+    margin-top: 1rem;
+  }
+
+  @media (max-width: 900px) {
+    .section-news {
+      padding: 3rem 1.5rem;
+    }
+  }
   
  
   
